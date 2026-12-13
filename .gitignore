@@ -1,0 +1,8 @@
+node_modules/
+.next/
+*.log
+linkedin-post.png
+post.txt
+push_to_github.py
+deploy_vercel.py
+media-generation*
